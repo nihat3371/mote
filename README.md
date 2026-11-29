@@ -65,7 +65,7 @@ Kept small on purpose:
 
 ## Family
 
-Small, fast, calm Windows tools: Mote · [Glint](https://github.com/nihat3371/glint) (ask Claude about your screen).
+Small, fast, calm Windows tools: Mote · [Glint](https://github.com/nihat3371/glint) (ask Claude about your screen) · [Prism](https://github.com/nihat3371/prism) (batch image converter) · [Snip](https://github.com/nihat3371/snip) (screenshot to clipboard).
 
 ## License
 
