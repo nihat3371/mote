@@ -1,4 +1,4 @@
-<p align="center"><img src="mote.ico" width="48" alt="Mote"></p>
+<p align="center"><img src="docs/banner.png" alt="Mote"></p>
 
 # Mote
 
